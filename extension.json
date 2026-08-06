@@ -1,7 +1,7 @@
 {
   "$": "ime.extension.theme",
   "meta": {
-    "id": "com.mantraproductions.auroville",
+    "id": "io.github.markoboskoauroville.auroville",
     "version": "1.0.0",
     "title": "Auroville",
     "description": "Four keyboard themes drawn from Auroville, South India: the dawn over the plateau, the gold of the Matrimandir, the green of the banyan at the centre, and a warm daylight companion. Dark by default, high contrast, no glare at night. Made by Marko Bosko / Mantra Productions.",
@@ -27,25 +27,33 @@
     {
       "id": "auroville_sunrise",
       "label": "Auroville Sunrise",
-      "authors": [ "Marko Bosko" ],
+      "authors": [
+        "Marko Bosko"
+      ],
       "isNight": true
     },
     {
       "id": "auroville_matrimandir",
       "label": "Auroville Matrimandir",
-      "authors": [ "Marko Bosko" ],
+      "authors": [
+        "Marko Bosko"
+      ],
       "isNight": true
     },
     {
       "id": "auroville_banyan",
       "label": "Auroville Banyan",
-      "authors": [ "Marko Bosko" ],
+      "authors": [
+        "Marko Bosko"
+      ],
       "isNight": true
     },
     {
       "id": "auroville_noon",
       "label": "Auroville Noon",
-      "authors": [ "Marko Bosko" ],
+      "authors": [
+        "Marko Bosko"
+      ],
       "isNight": false
     }
   ]
