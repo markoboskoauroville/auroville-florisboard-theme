@@ -1,8 +1,8 @@
 {
   "$schema": "https://schemas.florisboard.org/snygg/v2/stylesheet",
   "@defines": {
-    "--primary": "#E8C36B",
-    "--primary-variant": "#B8912F",
+    "--primary": "#14100C",
+    "--primary-variant": "#241B15",
     "--secondary": "#C97B4A",
     "--secondary-variant": "#8A4B26",
     "--background": "#120E0B",
@@ -16,7 +16,7 @@
     "--one-hand-background": "#241B15",
     "--one-hand-foreground": "#F0E3C8",
     "--incognito-icon-color": "#ffffff11",
-    "--on-primary": "#1B1206",
+    "--on-primary": "#E8C36B",
     "--on-background": "#F0E3C8",
     "--on-background-disabled": "#F0E3C848",
     "--on-surface": "#EFE2CA",
@@ -73,7 +73,9 @@
   },
   "key[code=10]": {
     "background": "var(--primary)",
-    "foreground": "var(--on-primary)"
+    "foreground": "var(--on-primary)",
+    "border-color": "var(--on-primary)",
+    "border-width": "1dp"
   },
   "key[code=10]:pressed": {
     "background": "var(--primary-variant)",
@@ -142,7 +144,9 @@
   "smartbar-action-key[code=-214]": {
     "background": "var(--primary)",
     "shape": "circle()",
-    "margin": "4dp"
+    "margin": "4dp",
+    "border-color": "var(--on-primary)",
+    "border-width": "1dp"
   },
   "smartbar-action-key-icon[code=-214]": {
     "foreground": "var(--on-primary)",

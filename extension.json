@@ -2,9 +2,9 @@
   "$": "ime.extension.theme",
   "meta": {
     "id": "io.github.markoboskoauroville.auroville",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "title": "Auroville",
-    "description": "Four keyboard themes drawn from Auroville, South India: the dawn over the plateau, the gold of the Matrimandir, the green of the banyan at the centre, and a warm daylight companion. Dark by default, high contrast, no glare at night. Made by Marko Bosko / Mantra Productions.",
+    "description": "Four keyboard themes drawn from Auroville, South India. Version 2 moves to a dark-and-gold treatment throughout: near-black key surfaces with warm gold lettering, accent keys outlined rather than filled, and colour kept for meaning rather than decoration. Made by Marko Bosko / Mantra Productions.",
     "keywords": [
       "auroville",
       "dark",

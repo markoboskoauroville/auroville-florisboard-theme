@@ -4,14 +4,15 @@ Four keyboard themes drawn from Auroville, South India.
 
 | Theme | |
 |---|---|
-| **Auroville Sunrise** | Night sky with the sun coming up over the horizon. Amber on near-black. |
+| **Auroville Sunrise** | Night sky before dawn. Near-black keys, warm gold lettering. |
 | **Auroville Matrimandir** | Gold on the deep red earth of the plateau. |
 | **Auroville Banyan** | Green over wet bark, after the tree at the centre. |
 | **Auroville Noon** | The daylight companion. Warm paper rather than clinical white. |
 
-The three dark themes are built for reading at night: high contrast, no glare,
-and dark text on the accent keys rather than white, which is easier on the eye
-at low brightness.
+Version 2 is dark and gold throughout. Key surfaces are near-black, lettering is
+warm gold, and accent keys are outlined rather than filled, so nothing on the
+keyboard is a slab of bright colour at night. Colour is kept for meaning rather
+than decoration.
 
 ## Install
 
