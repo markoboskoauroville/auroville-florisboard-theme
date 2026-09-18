@@ -1,3 +1,5 @@
+### [Download the latest build](https://github.com/markoboskoauroville/auroville-florisboard-theme/releases/latest)
+
 # Auroville themes for FlorisBoard
 
 Four keyboard themes drawn from Auroville, South India.
